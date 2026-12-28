@@ -1,0 +1,33 @@
+---
+title: "clinChat"
+subtitle: "Conversational Interfaces for Clinical Data with Large Language Models"
+---
+
+**Version:** 0.2.0 · **License:** MIT
+
+`clinChat` provides privacy-aware tools and ready-to-use Shiny applications for interacting with clinical datasets through natural language. Built on `ellmer` and `shinychat`, it keeps raw data local.
+
+## Key Features
+
+- Privacy-first design (data stays on your machine by default)
+- Pre-built tools for demographics, adverse events, filtering, and plotting
+- Easy integration with OpenAI, Anthropic, Ollama, or other providers
+
+## Installation
+
+```r
+install.packages("clinChat")
+```
+
+## Example
+
+```r
+library(clinChat)
+chat <- create_clinical_chat(data = your_adsl, provider = "ollama")
+launch_clinical_chat(chat)
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=clinChat)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/clinChat)

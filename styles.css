@@ -1,0 +1,135 @@
+/* Cleaner, more modern styles */
+
+:root {
+  --primary: #1e293b;
+  --accent: #2563eb;
+  --text: #334155;
+  --muted: #64748b;
+  --bg: #f8fafc;
+  --card: #ffffff;
+  --border: #e2e8f0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.75;
+  font-size: 1.02rem;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: #1e293b;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 0.6rem;
+  color: white !important;
+  letter-spacing: -0.4px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: var(--primary);
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+
+h2 {
+  margin-top: 2.8rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Tabs */
+.panel-tabset .nav-link {
+  font-weight: 500;
+  color: var(--muted);
+  padding: 0.6rem 1rem;
+}
+
+.panel-tabset .nav-link.active {
+  color: var(--accent);
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent);
+}
+
+/* Code */
+code {
+  background: #f1f5f9;
+  padding: 0.15rem 0.4rem;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+pre {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+/* Package cards (used in packages page) */
+.pkg-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+}
+
+.pkg-card h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.pkg-card p {
+  margin-bottom: 0.75rem;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* Lists */
+ul li {
+  margin-bottom: 0.35rem;
+}
+
+/* Footer area */
+.page-footer {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.9rem;
+  text-align: center;
+}

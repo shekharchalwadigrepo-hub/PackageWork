@@ -1,0 +1,35 @@
+---
+title: "chatcache"
+subtitle: "Persistent Cache for ellmer and shinychat LLM Interactions"
+---
+
+**Version:** 0.1.0 · **License:** MIT
+
+`chatcache` stores prompts and model responses in a local SQLite database so repeated queries return instantly.
+
+## Key Features
+
+- Automatic caching across sessions
+- Works with any `ellmer` chat object
+- Simple API: `cached_chat()`, `chatcache_list()`, `chatcache_clear()`
+
+## Installation
+
+```r
+install.packages("chatcache")
+```
+
+## Example
+
+```r
+library(chatcache)
+library(ellmer)
+chatcache_init()
+chat <- chat_openai(system_prompt = "Be concise.")
+answer <- cached_chat(chat, "Summarize adverse events by SOC")
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=chatcache)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/chatcache)

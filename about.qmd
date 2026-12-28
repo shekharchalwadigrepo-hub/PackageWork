@@ -1,0 +1,14 @@
+---
+title: "About"
+---
+
+## About
+
+**Shekhar Eranna Chalwadi** develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.
+
+All packages are available on [CRAN](https://cran.r-project.org) under the MIT License.
+
+### Contact
+
+- GitHub: [shekharchalwadigrepo-hub](https://github.com/shekharchalwadigrepo-hub)
+- Email: skrchalwadicg@gmail.com

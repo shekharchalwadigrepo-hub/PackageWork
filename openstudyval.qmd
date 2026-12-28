@@ -1,0 +1,35 @@
+---
+title: "openstudyval"
+subtitle: "Open Validator for FDA Study-Data Submissions"
+---
+
+**Version:** 0.1.1 · **License:** MIT
+
+`openstudyval` is an independent open-source validator for FDA study-data submissions.
+
+## Key Features
+
+- FDA technical-rejection criteria checks
+- SAS XPORT constraints
+- SDTM / SEND / ADaM structural rules
+- HTML and CSV validation reports
+
+## Installation
+
+```r
+install.packages("openstudyval")
+```
+
+## Example
+
+```r
+library(openstudyval)
+report <- validate_submission(example_study("sdtm"), standard = "SDTM")
+summary(report)
+write_validation_report(report, "validation-report.html")
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=openstudyval)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/openstudyval)

@@ -1,0 +1,34 @@
+---
+title: "definecore"
+subtitle: "Generate CDISC Define-XML from Metacore Objects"
+---
+
+**Version:** 0.1.1 · **License:** MIT
+
+`definecore` creates Define-XML 2.0 and 2.1 documents from `metacore` metadata objects.
+
+## Key Features
+
+- Define-XML 2.0 and 2.1 support
+- Integrates with the pharmaverse `metacore` ecosystem
+- Regulatory-ready output
+
+## Installation
+
+```r
+install.packages("definecore")
+```
+
+## Example
+
+```r
+library(definecore)
+library(metacore)
+load(metacore_example("pilot_ADaM.rda"))
+write_define_xml(metacore, "define.xml", define_version = "2.1")
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=definecore)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/definecore)

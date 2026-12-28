@@ -1,0 +1,34 @@
+---
+title: "clinRval"
+subtitle: "Risk-Based Validation of R in Clinical Trials"
+---
+
+**Version:** 0.1.2 · **License:** MIT
+
+`clinRval` helps generate evidence suitable for regulatory submissions under FDA 21 CFR Part 11 and ICH E6.
+
+## Key Features
+
+- Environment capture for Installation Qualification
+- Reference accuracy checks
+- Validation report helpers
+
+## Installation
+
+```r
+install.packages("clinRval")
+```
+
+## Example
+
+```r
+library(clinRval)
+env <- capture_environment()
+results <- run_clinical_tests()
+write_validation_report(env, results)
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=clinRval)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/clinRval)

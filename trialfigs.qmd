@@ -1,0 +1,33 @@
+---
+title: "trialfigs"
+subtitle: "Efficacy and Safety Graphics for Clinical Review Packages"
+---
+
+**Version:** 0.1.0 · **License:** MIT
+
+`trialfigs` generates submission-style figures for clinical review packages, including therapeutic-area simulators and shared safety plots.
+
+## Key Features
+
+- Oncology: Kaplan-Meier, waterfalls, swimmer plots, spider plots
+- Shared safety: adverse-event dot plot, eDISH, laboratory shift, exposure
+- Synthetic data simulators
+
+## Installation
+
+```r
+install.packages("trialfigs")
+```
+
+## Example
+
+```r
+library(trialfigs)
+plot_km(data = sim_oncology(), time = "AVAL", event = "CNSR")
+plot_waterfall(data = sim_oncology())
+```
+
+## Links
+
+- [CRAN](https://cran.r-project.org/package=trialfigs)
+- [GitHub](https://github.com/shekharchalwadigrepo-hub/trialfigs)

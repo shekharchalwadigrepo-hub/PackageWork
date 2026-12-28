@@ -1,0 +1,25 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Shekhar's Clinical R"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Home
+      - href: packages.qmd
+        text: Packages
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/shekharchalwadigrepo-hub
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    code-copy: true

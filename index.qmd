@@ -1,0 +1,56 @@
+---
+title: "Welcome"
+---
+
+# Shekhar's Clinical R
+
+Open-source R packages for clinical research, regulatory submissions, and modern data workflows.
+
+## About This Site
+
+This website documents a collection of R packages developed for clinical trial work, regulatory submissions, and AI-assisted data analysis. All packages are published on CRAN and released under the MIT License.
+
+## Packages at a Glance
+
+| Area | Packages |
+|------|----------|
+| **AI & LLM** | clinChat, chatcache |
+| **Clinical Trials** | trialfigs, clinRval |
+| **Regulatory / FDA** | definecore, openstudyval |
+
+## Quick Start
+
+Install all packages at once:
+
+```r
+install.packages(c(
+  "clinChat",
+  "chatcache",
+  "trialfigs",
+  "clinRval",
+  "definecore",
+  "openstudyval"
+))
+```
+
+Or install individually as needed.
+
+## Related Packages
+
+Some packages work well together:
+
+- **clinChat + chatcache** — Use `chatcache` to cache LLM responses when building conversational interfaces with `clinChat`.
+- **definecore + openstudyval** — Generate Define-XML with `definecore`, then validate the study package with `openstudyval`.
+- **trialfigs + clinRval** — Create submission-style figures and support validation evidence for the same clinical review workflow.
+
+## Navigation
+
+- **[Packages](packages.html)** — Detailed documentation for each package
+- **[About](about.html)** — Contact and background
+
+## Author
+
+**Shekhar Eranna Chalwadi**
+
+- GitHub: [shekharchalwadigrepo-hub](https://github.com/shekharchalwadigrepo-hub)
+- CRAN: [packages by author](https://cran.r-project.org/web/checks/check_results_by_author.html)

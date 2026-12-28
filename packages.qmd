@@ -1,0 +1,116 @@
+---
+title: "Packages"
+subtitle: "Detailed documentation"
+---
+
+::: {.panel-tabset}
+
+## AI & LLM Tools
+
+::: {.panel-tabset}
+
+### clinChat
+
+::: {.pkg-card}
+**clinChat** — Conversational interfaces for clinical data using large language models.
+
+Privacy-first design built on `ellmer` and `shinychat`. Raw data stays local.
+
+**Install**
+```r
+install.packages("clinChat")
+```
+
+[CRAN](https://cran.r-project.org/package=clinChat) · [GitHub](https://github.com/shekharchalwadigrepo-hub/clinChat)
+:::
+
+### chatcache
+
+::: {.pkg-card}
+**chatcache** — Persistent SQLite cache for ellmer and shinychat interactions.
+
+Reduces API costs and latency for repeated queries.
+
+**Install**
+```r
+install.packages("chatcache")
+```
+
+[CRAN](https://cran.r-project.org/package=chatcache) · [GitHub](https://github.com/shekharchalwadigrepo-hub/chatcache)
+:::
+
+:::
+
+## Clinical Trial Tools
+
+::: {.panel-tabset}
+
+### trialfigs
+
+::: {.pkg-card}
+**trialfigs** — Submission-style efficacy and safety graphics for clinical review packages.
+
+Includes therapeutic-area simulators and standard safety plots.
+
+**Install**
+```r
+install.packages("trialfigs")
+```
+
+[CRAN](https://cran.r-project.org/package=trialfigs) · [GitHub](https://github.com/shekharchalwadigrepo-hub/trialfigs)
+:::
+
+### clinRval
+
+::: {.pkg-card}
+**clinRval** — Risk-based validation of R in clinical trials.
+
+Supports environment capture and accuracy checks for regulatory evidence.
+
+**Install**
+```r
+install.packages("clinRval")
+```
+
+[CRAN](https://cran.r-project.org/package=clinRval) · [GitHub](https://github.com/shekharchalwadigrepo-hub/clinRval)
+:::
+
+:::
+
+## Regulatory & Submission Tools
+
+::: {.panel-tabset}
+
+### definecore
+
+::: {.pkg-card}
+**definecore** — Generate CDISC Define-XML from metacore objects.
+
+Creates Define-XML 2.0 and 2.1 documents ready for regulatory review.
+
+**Install**
+```r
+install.packages("definecore")
+```
+
+[CRAN](https://cran.r-project.org/package=definecore) · [GitHub](https://github.com/shekharchalwadigrepo-hub/definecore)
+:::
+
+### openstudyval
+
+::: {.pkg-card}
+**openstudyval** — Open validator for FDA study-data submissions.
+
+Checks technical-rejection criteria, XPORT constraints, and SDTM/SEND/ADaM rules.
+
+**Install**
+```r
+install.packages("openstudyval")
+```
+
+[CRAN](https://cran.r-project.org/package=openstudyval) · [GitHub](https://github.com/shekharchalwadigrepo-hub/openstudyval)
+:::
+
+:::
+
+:::
