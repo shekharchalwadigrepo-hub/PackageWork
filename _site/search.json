@@ -35,135 +35,37 @@
     "text": "Links\n\nCRAN\nGitHub"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome",
+    "objectID": "openstudyval.html",
+    "href": "openstudyval.html",
+    "title": "openstudyval",
     "section": "",
-    "text": "Open-source R packages for clinical research, regulatory submissions, and modern data workflows.\n\n\nThis website documents a collection of R packages developed for clinical trial work, regulatory submissions, and AI-assisted data analysis. All packages are published on CRAN and released under the MIT License.\n\n\n\n\n\n\nArea\nPackages\n\n\n\n\nAI & LLM\nclinChat, chatcache\n\n\nClinical Trials\ntrialfigs, clinRval\n\n\nRegulatory / FDA\ndefinecore, openstudyval\n\n\n\n\n\n\nInstall all packages at once:\ninstall.packages(c(\n  \"clinChat\",\n  \"chatcache\",\n  \"trialfigs\",\n  \"clinRval\",\n  \"definecore\",\n  \"openstudyval\"\n))\nOr install individually as needed.\n\n\n\nSome packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow.\n\n\n\n\n\nPackages — Detailed documentation for each package\nAbout — Contact and background\n\n\n\n\nShekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nCRAN: packages by author"
+    "text": "Version: 0.1.1 · License: MIT\nopenstudyval is an independent open-source validator for FDA study-data submissions."
   },
   {
-    "objectID": "index.html#package-quick-links",
-    "href": "index.html#package-quick-links",
-    "title": "Shekhar’s Clinical R",
-    "section": "Package Quick Links",
-    "text": "Package Quick Links\n\n\n\nPackage\nCategory\nCRAN Page\n\n\n\n\nclinChat\nAI\nCRAN\n\n\nchatcache\nAI\nCRAN\n\n\ntrialfigs\nClinical Trials\nCRAN\n\n\nclinRval\nClinical Trials\nCRAN\n\n\ndefinecore\nFDA Submission\nCRAN\n\n\nopenstudyval\nFDA Submission\nCRAN"
-  },
-  {
-    "objectID": "clinrval.html",
-    "href": "clinrval.html",
-    "title": "clinRval",
-    "section": "",
-    "text": "Version: 0.1.2 · License: MIT\nclinRval helps generate evidence suitable for regulatory submissions under FDA 21 CFR Part 11 and ICH E6."
-  },
-  {
-    "objectID": "clinrval.html#key-features",
-    "href": "clinrval.html#key-features",
-    "title": "clinRval",
+    "objectID": "openstudyval.html#key-features",
+    "href": "openstudyval.html#key-features",
+    "title": "openstudyval",
     "section": "Key Features",
-    "text": "Key Features\n\nEnvironment capture for Installation Qualification\nReference accuracy checks\nValidation report helpers"
+    "text": "Key Features\n\nFDA technical-rejection criteria checks\nSAS XPORT constraints\nSDTM / SEND / ADaM structural rules\nHTML and CSV validation reports"
   },
   {
-    "objectID": "clinrval.html#installation",
-    "href": "clinrval.html#installation",
-    "title": "clinRval",
+    "objectID": "openstudyval.html#installation",
+    "href": "openstudyval.html#installation",
+    "title": "openstudyval",
     "section": "Installation",
-    "text": "Installation\ninstall.packages(\"clinRval\")"
+    "text": "Installation\ninstall.packages(\"openstudyval\")"
   },
   {
-    "objectID": "clinrval.html#example",
-    "href": "clinrval.html#example",
-    "title": "clinRval",
+    "objectID": "openstudyval.html#example",
+    "href": "openstudyval.html#example",
+    "title": "openstudyval",
     "section": "Example",
-    "text": "Example\nlibrary(clinRval)\nenv &lt;- capture_environment()\nresults &lt;- run_clinical_tests()\nwrite_validation_report(env, results)"
+    "text": "Example\nlibrary(openstudyval)\nreport &lt;- validate_submission(example_study(\"sdtm\"), standard = \"SDTM\")\nsummary(report)\nwrite_validation_report(report, \"validation-report.html\")"
   },
   {
-    "objectID": "clinrval.html#links",
-    "href": "clinrval.html#links",
-    "title": "clinRval",
-    "section": "Links",
-    "text": "Links\n\nCRAN\nGitHub"
-  },
-  {
-    "objectID": "chatcache.html",
-    "href": "chatcache.html",
-    "title": "chatcache",
-    "section": "",
-    "text": "Version: 0.1.0 · License: MIT\nchatcache stores prompts and model responses in a local SQLite database so repeated queries return instantly."
-  },
-  {
-    "objectID": "chatcache.html#key-features",
-    "href": "chatcache.html#key-features",
-    "title": "chatcache",
-    "section": "Key Features",
-    "text": "Key Features\n\nAutomatic caching across sessions\nWorks with any ellmer chat object\nSimple API: cached_chat(), chatcache_list(), chatcache_clear()"
-  },
-  {
-    "objectID": "chatcache.html#installation",
-    "href": "chatcache.html#installation",
-    "title": "chatcache",
-    "section": "Installation",
-    "text": "Installation\ninstall.packages(\"chatcache\")"
-  },
-  {
-    "objectID": "chatcache.html#example",
-    "href": "chatcache.html#example",
-    "title": "chatcache",
-    "section": "Example",
-    "text": "Example\nlibrary(chatcache)\nlibrary(ellmer)\nchatcache_init()\nchat &lt;- chat_openai(system_prompt = \"Be concise.\")\nanswer &lt;- cached_chat(chat, \"Summarize adverse events by SOC\")"
-  },
-  {
-    "objectID": "chatcache.html#links",
-    "href": "chatcache.html#links",
-    "title": "chatcache",
-    "section": "Links",
-    "text": "Links\n\nCRAN\nGitHub"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
-  },
-  {
-    "objectID": "about.html#about",
-    "href": "about.html#about",
-    "title": "About",
-    "section": "",
-    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
-  },
-  {
-    "objectID": "clinchat.html",
-    "href": "clinchat.html",
-    "title": "clinChat",
-    "section": "",
-    "text": "clinChat provides privacy-aware tools and ready-to-use Shiny applications for interacting with clinical datasets through natural language. Built on ellmer and shinychat, it keeps raw data local and only shares controlled summaries or tool results with the model."
-  },
-  {
-    "objectID": "clinchat.html#key-features",
-    "href": "clinchat.html#key-features",
-    "title": "clinChat",
-    "section": "Key Features",
-    "text": "Key Features\n\nPrivacy-first design (data stays on your machine by default)\nPre-built tools for demographics, adverse events, filtering, and plotting\nEasy integration with OpenAI, Anthropic, Ollama, or other providers\nLaunchable chat interfaces for exploratory analysis"
-  },
-  {
-    "objectID": "clinchat.html#installation",
-    "href": "clinchat.html#installation",
-    "title": "clinChat",
-    "section": "Installation",
-    "text": "Installation\ninstall.packages(\"clinChat\")"
-  },
-  {
-    "objectID": "clinchat.html#example",
-    "href": "clinchat.html#example",
-    "title": "clinChat",
-    "section": "Example",
-    "text": "Example\nlibrary(clinChat)\n\nchat &lt;- create_clinical_chat(\n  data = your_adsl,\n  provider = \"ollama\",\n  model = \"llama3.2\"\n)\n\nlaunch_clinical_chat(chat)"
-  },
-  {
-    "objectID": "clinchat.html#links",
-    "href": "clinchat.html#links",
-    "title": "clinChat",
+    "objectID": "openstudyval.html#links",
+    "href": "openstudyval.html#links",
+    "title": "openstudyval",
     "section": "Links",
     "text": "Links\n\nCRAN\nGitHub"
   },
@@ -203,74 +105,130 @@
     "text": "Links\n\nCRAN\nGitHub"
   },
   {
-    "objectID": "openstudyval.html",
-    "href": "openstudyval.html",
-    "title": "openstudyval",
+    "objectID": "clinchat.html",
+    "href": "clinchat.html",
+    "title": "clinChat",
     "section": "",
-    "text": "Version: 0.1.1 · License: MIT\nopenstudyval is an independent open-source validator for FDA study-data submissions."
+    "text": "Version: 0.2.0 · License: MIT\nclinChat provides privacy-aware tools and ready-to-use Shiny applications for interacting with clinical datasets through natural language. Built on ellmer and shinychat, it keeps raw data local."
   },
   {
-    "objectID": "openstudyval.html#key-features",
-    "href": "openstudyval.html#key-features",
-    "title": "openstudyval",
+    "objectID": "clinchat.html#key-features",
+    "href": "clinchat.html#key-features",
+    "title": "clinChat",
     "section": "Key Features",
-    "text": "Key Features\n\nFDA technical-rejection criteria checks\nSAS XPORT constraints\nSDTM / SEND / ADaM structural rules\nHTML and CSV validation reports"
+    "text": "Key Features\n\nPrivacy-first design (data stays on your machine by default)\nPre-built tools for demographics, adverse events, filtering, and plotting\nEasy integration with OpenAI, Anthropic, Ollama, or other providers"
   },
   {
-    "objectID": "openstudyval.html#installation",
-    "href": "openstudyval.html#installation",
-    "title": "openstudyval",
+    "objectID": "clinchat.html#installation",
+    "href": "clinchat.html#installation",
+    "title": "clinChat",
     "section": "Installation",
-    "text": "Installation\ninstall.packages(\"openstudyval\")"
+    "text": "Installation\ninstall.packages(\"clinChat\")"
   },
   {
-    "objectID": "openstudyval.html#example",
-    "href": "openstudyval.html#example",
-    "title": "openstudyval",
+    "objectID": "clinchat.html#example",
+    "href": "clinchat.html#example",
+    "title": "clinChat",
     "section": "Example",
-    "text": "Example\nlibrary(openstudyval)\nreport &lt;- validate_submission(example_study(\"sdtm\"), standard = \"SDTM\")\nsummary(report)\nwrite_validation_report(report, \"validation-report.html\")"
+    "text": "Example\nlibrary(clinChat)\nchat &lt;- create_clinical_chat(data = your_adsl, provider = \"ollama\")\nlaunch_clinical_chat(chat)"
   },
   {
-    "objectID": "openstudyval.html#links",
-    "href": "openstudyval.html#links",
-    "title": "openstudyval",
+    "objectID": "clinchat.html#links",
+    "href": "clinchat.html#links",
+    "title": "clinChat",
     "section": "Links",
     "text": "Links\n\nCRAN\nGitHub"
   },
   {
-    "objectID": "index.html#overview",
-    "href": "index.html#overview",
-    "title": "Shekhar’s Clinical R",
-    "section": "Overview",
-    "text": "Overview\nThis site documents R packages developed for clinical trial analysis, regulatory submissions, and modern data science workflows. All packages are available on CRAN under the MIT License.\n\nAI & LLM ToolsClinical Trial ToolsRegulatory & Submission Tools\n\n\n\nclinChat\nConversational interfaces for clinical data using large language models. Built on ellmer and shinychat with privacy-first design — raw data remains local.\nInstallation\ninstall.packages(\"clinChat\")\nDocumentation · CRAN\n\n\n\nchatcache\nPersistent SQLite cache for LLM interactions in ellmer and shinychat applications. Reduces API costs and latency for repeated queries.\nInstallation\ninstall.packages(\"chatcache\")\nDocumentation · CRAN\n\n\n\n\n\ntrialfigs\nSubmission-style efficacy and safety graphics for clinical review packages. Includes therapeutic-area simulators and standard safety plots aligned with RECIST 1.1 and FDA guidance.\nInstallation\ninstall.packages(\"trialfigs\")\nDocumentation · CRAN\n\n\n\nclinRval\nRisk-based validation support for R environments and analysis programs used in clinical trials. Generates evidence suitable for FDA 21 CFR Part 11 and ICH E6 contexts.\nInstallation\ninstall.packages(\"clinRval\")\nDocumentation · CRAN\n\n\n\n\n\ndefinecore\nGenerates CDISC Define-XML 2.0 and 2.1 documents from metacore metadata objects. Integrates with the pharmaverse ecosystem.\nInstallation\ninstall.packages(\"definecore\")\nDocumentation · CRAN\n\n\n\nopenstudyval\nIndependent open-source validator for FDA study-data submissions. Checks technical-rejection criteria, SAS XPORT constraints, and SDTM/SEND/ADaM structural rules.\nInstallation\ninstall.packages(\"openstudyval\")\nDocumentation · CRAN"
-  },
-  {
-    "objectID": "index.html#all-packages",
-    "href": "index.html#all-packages",
-    "title": "Shekhar’s Clinical R",
-    "section": "All Packages",
-    "text": "All Packages\n\n\n\nPackage\nFocus\nLinks\n\n\n\n\nclinChat\nClinical LLM interfaces\nDocs · CRAN\n\n\nchatcache\nLLM response caching\nDocs · CRAN\n\n\ntrialfigs\nClinical graphics\nDocs · CRAN\n\n\nclinRval\nR validation\nDocs · CRAN\n\n\ndefinecore\nDefine-XML generation\nDocs · CRAN\n\n\nopenstudyval\nStudy data validation\nDocs · CRAN"
-  },
-  {
-    "objectID": "packages.html",
-    "href": "packages.html",
-    "title": "Packages",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "AI & LLM ToolsClinical Trial ToolsRegulatory & Submission Tools\n\n\n\nclinChatchatcache\n\n\n\nclinChat — Conversational interfaces for clinical data using large language models.\nPrivacy-first design built on ellmer and shinychat. Raw data stays local.\nInstall\ninstall.packages(\"clinChat\")\nCRAN · GitHub\n\n\n\n\nchatcache — Persistent SQLite cache for ellmer and shinychat interactions.\nReduces API costs and latency for repeated queries.\nInstall\ninstall.packages(\"chatcache\")\nCRAN · GitHub\n\n\n\n\n\n\n\ntrialfigsclinRval\n\n\n\ntrialfigs — Submission-style efficacy and safety graphics for clinical review packages.\nIncludes therapeutic-area simulators and standard safety plots.\nInstall\ninstall.packages(\"trialfigs\")\nCRAN · GitHub\n\n\n\n\nclinRval — Risk-based validation of R in clinical trials.\nSupports environment capture and accuracy checks for regulatory evidence.\nInstall\ninstall.packages(\"clinRval\")\nCRAN · GitHub\n\n\n\n\n\n\n\ndefinecoreopenstudyval\n\n\n\ndefinecore — Generate CDISC Define-XML from metacore objects.\nCreates Define-XML 2.0 and 2.1 documents ready for regulatory review.\nInstall\ninstall.packages(\"definecore\")\nCRAN · GitHub\n\n\n\n\nopenstudyval — Open validator for FDA study-data submissions.\nChecks technical-rejection criteria, XPORT constraints, and SDTM/SEND/ADaM rules.\nInstall\ninstall.packages(\"openstudyval\")\nCRAN · GitHub"
+    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
   },
   {
-    "objectID": "packages.html#overview",
-    "href": "packages.html#overview",
-    "title": "Shekhar’s Clinical R",
-    "section": "Overview",
-    "text": "Overview\nThis site documents R packages developed for clinical trial analysis, regulatory submissions, and modern data science workflows. All packages are available on CRAN under the MIT License.\n\nAI & LLM ToolsClinical Trial ToolsRegulatory & Submission Tools\n\n\n\nclinChat\nConversational interfaces for clinical data using large language models. Built on ellmer and shinychat with privacy-first design — raw data remains local.\nInstallation\ninstall.packages(\"clinChat\")\nDocumentation · CRAN\n\n\n\nchatcache\nPersistent SQLite cache for LLM interactions in ellmer and shinychat applications. Reduces API costs and latency for repeated queries.\nInstallation\ninstall.packages(\"chatcache\")\nDocumentation · CRAN\n\n\n\n\n\ntrialfigs\nSubmission-style efficacy and safety graphics for clinical review packages. Includes therapeutic-area simulators and standard safety plots aligned with RECIST 1.1 and FDA guidance.\nInstallation\ninstall.packages(\"trialfigs\")\nDocumentation · CRAN\n\n\n\nclinRval\nRisk-based validation support for R environments and analysis programs used in clinical trials. Generates evidence suitable for FDA 21 CFR Part 11 and ICH E6 contexts.\nInstallation\ninstall.packages(\"clinRval\")\nDocumentation · CRAN\n\n\n\n\n\ndefinecore\nGenerates CDISC Define-XML 2.0 and 2.1 documents from metacore metadata objects. Integrates with the pharmaverse ecosystem.\nInstallation\ninstall.packages(\"definecore\")\nDocumentation · CRAN\n\n\n\nopenstudyval\nIndependent open-source validator for FDA study-data submissions. Checks technical-rejection criteria, SAS XPORT constraints, and SDTM/SEND/ADaM structural rules.\nInstallation\ninstall.packages(\"openstudyval\")\nDocumentation · CRAN"
+    "objectID": "about.html#about",
+    "href": "about.html#about",
+    "title": "About",
+    "section": "",
+    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
   },
   {
-    "objectID": "packages.html#all-packages",
-    "href": "packages.html#all-packages",
-    "title": "Shekhar’s Clinical R",
-    "section": "All Packages",
-    "text": "All Packages\n\n\n\nPackage\nFocus\nLinks\n\n\n\n\nclinChat\nClinical LLM interfaces\nDocs · CRAN\n\n\nchatcache\nLLM response caching\nDocs · CRAN\n\n\ntrialfigs\nClinical graphics\nDocs · CRAN\n\n\nclinRval\nR validation\nDocs · CRAN\n\n\ndefinecore\nDefine-XML generation\nDocs · CRAN\n\n\nopenstudyval\nStudy data validation\nDocs · CRAN"
+    "objectID": "chatcache.html",
+    "href": "chatcache.html",
+    "title": "chatcache",
+    "section": "",
+    "text": "Version: 0.1.0 · License: MIT\nchatcache stores prompts and model responses in a local SQLite database so repeated queries return instantly."
+  },
+  {
+    "objectID": "chatcache.html#key-features",
+    "href": "chatcache.html#key-features",
+    "title": "chatcache",
+    "section": "Key Features",
+    "text": "Key Features\n\nAutomatic caching across sessions\nWorks with any ellmer chat object\nSimple API: cached_chat(), chatcache_list(), chatcache_clear()"
+  },
+  {
+    "objectID": "chatcache.html#installation",
+    "href": "chatcache.html#installation",
+    "title": "chatcache",
+    "section": "Installation",
+    "text": "Installation\ninstall.packages(\"chatcache\")"
+  },
+  {
+    "objectID": "chatcache.html#example",
+    "href": "chatcache.html#example",
+    "title": "chatcache",
+    "section": "Example",
+    "text": "Example\nlibrary(chatcache)\nlibrary(ellmer)\nchatcache_init()\nchat &lt;- chat_openai(system_prompt = \"Be concise.\")\nanswer &lt;- cached_chat(chat, \"Summarize adverse events by SOC\")"
+  },
+  {
+    "objectID": "chatcache.html#links",
+    "href": "chatcache.html#links",
+    "title": "chatcache",
+    "section": "Links",
+    "text": "Links\n\nCRAN\nGitHub"
+  },
+  {
+    "objectID": "clinrval.html",
+    "href": "clinrval.html",
+    "title": "clinRval",
+    "section": "",
+    "text": "Version: 0.1.2 · License: MIT\nclinRval helps generate evidence suitable for regulatory submissions under FDA 21 CFR Part 11 and ICH E6."
+  },
+  {
+    "objectID": "clinrval.html#key-features",
+    "href": "clinrval.html#key-features",
+    "title": "clinRval",
+    "section": "Key Features",
+    "text": "Key Features\n\nEnvironment capture for Installation Qualification\nReference accuracy checks\nValidation report helpers"
+  },
+  {
+    "objectID": "clinrval.html#installation",
+    "href": "clinrval.html#installation",
+    "title": "clinRval",
+    "section": "Installation",
+    "text": "Installation\ninstall.packages(\"clinRval\")"
+  },
+  {
+    "objectID": "clinrval.html#example",
+    "href": "clinrval.html#example",
+    "title": "clinRval",
+    "section": "Example",
+    "text": "Example\nlibrary(clinRval)\nenv &lt;- capture_environment()\nresults &lt;- run_clinical_tests()\nwrite_validation_report(env, results)"
+  },
+  {
+    "objectID": "clinrval.html#links",
+    "href": "clinrval.html#links",
+    "title": "clinRval",
+    "section": "Links",
+    "text": "Links\n\nCRAN\nGitHub"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome",
+    "section": "",
+    "text": "Open-source R packages for clinical research, regulatory submissions, and modern data workflows.\n\n\nThis website documents a collection of R packages developed for clinical trial work, regulatory submissions, and AI-assisted data analysis. All packages are published on CRAN and released under the MIT License.\n\n\n\n\n\n\nArea\nPackages\n\n\n\n\nAI & LLM\nclinChat, chatcache\n\n\nClinical Trials\ntrialfigs, clinRval\n\n\nRegulatory / FDA\ndefinecore, openstudyval\n\n\n\n\n\n\nInstall all packages at once:\ninstall.packages(c(\n  \"clinChat\",\n  \"chatcache\",\n  \"trialfigs\",\n  \"clinRval\",\n  \"definecore\",\n  \"openstudyval\"\n))\nOr install individually as needed.\n\n\n\nSome packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow.\n\n\n\n\n\nPackages — Detailed documentation for each package\nAbout — Contact and background\n\n\n\n\nShekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nCRAN: packages by author"
   },
   {
     "objectID": "index.html#about-this-site",
@@ -294,6 +252,13 @@
     "text": "Install all packages at once:\ninstall.packages(c(\n  \"clinChat\",\n  \"chatcache\",\n  \"trialfigs\",\n  \"clinRval\",\n  \"definecore\",\n  \"openstudyval\"\n))\nOr install individually as needed."
   },
   {
+    "objectID": "index.html#related-packages",
+    "href": "index.html#related-packages",
+    "title": "Welcome",
+    "section": "",
+    "text": "Some packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow."
+  },
+  {
     "objectID": "index.html#navigation",
     "href": "index.html#navigation",
     "title": "Welcome",
@@ -308,10 +273,10 @@
     "text": "Shekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nCRAN: packages by author"
   },
   {
-    "objectID": "index.html#related-packages",
-    "href": "index.html#related-packages",
-    "title": "Welcome",
+    "objectID": "packages.html",
+    "href": "packages.html",
+    "title": "Packages",
     "section": "",
-    "text": "Some packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow."
+    "text": "AI & LLM ToolsClinical Trial ToolsRegulatory & Submission Tools\n\n\n\nclinChatchatcache\n\n\n\nclinChat — Conversational interfaces for clinical data using large language models.\nPrivacy-first design built on ellmer and shinychat. Raw data stays local.\nInstall\ninstall.packages(\"clinChat\")\nCRAN · GitHub\n\n\n\n\nchatcache — Persistent SQLite cache for ellmer and shinychat interactions.\nReduces API costs and latency for repeated queries.\nInstall\ninstall.packages(\"chatcache\")\nCRAN · GitHub\n\n\n\n\n\n\n\ntrialfigsclinRval\n\n\n\ntrialfigs — Submission-style efficacy and safety graphics for clinical review packages.\nIncludes therapeutic-area simulators and standard safety plots.\nInstall\ninstall.packages(\"trialfigs\")\nCRAN · GitHub\n\n\n\n\nclinRval — Risk-based validation of R in clinical trials.\nSupports environment capture and accuracy checks for regulatory evidence.\nInstall\ninstall.packages(\"clinRval\")\nCRAN · GitHub\n\n\n\n\n\n\n\ndefinecoreopenstudyval\n\n\n\ndefinecore — Generate CDISC Define-XML from metacore objects.\nCreates Define-XML 2.0 and 2.1 documents ready for regulatory review.\nInstall\ninstall.packages(\"definecore\")\nCRAN · GitHub\n\n\n\n\nopenstudyval — Open validator for FDA study-data submissions.\nChecks technical-rejection criteria, XPORT constraints, and SDTM/SEND/ADaM rules.\nInstall\ninstall.packages(\"openstudyval\")\nCRAN · GitHub"
   }
 ]
