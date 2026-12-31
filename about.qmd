@@ -2,13 +2,62 @@
 title: "About"
 ---
 
-## About
+# Shekhar Eranna Chalwadi
 
-**Shekhar Eranna Chalwadi** develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.
+**Technical Lead – Statistical Programming**  
+Ephicacy Lifescience Analytics, Bengaluru
 
-All packages are available on [CRAN](https://cran.r-project.org) under the MIT License.
+Developer of open-source R packages for clinical research, regulatory submissions, and AI-assisted workflows. All packages are available on CRAN under the MIT License.
 
-### Contact
+---
 
-- GitHub: [shekharchalwadigrepo-hub](https://github.com/shekharchalwadigrepo-hub)
-- Email: skrchalwadicg@gmail.com
+## Experience
+
+**Technical Lead – Statistical Programming** · Ephicacy Lifescience Analytics (Aug 2023 – Present)  
+Lead development of R Shiny applications for clinical safety and efficacy analysis, including automated testing, CI/CD workflows, and SAS-to-R training.
+
+**Assistant Manager – Data Science** · TCS (Jan 2022 – Aug 2023)  
+Built predictive models and R Shiny applications for clinical trial fraud detection and reporting.
+
+**Consultant – Statistical Modeling** · Capgemini (Oct 2015 – Jan 2022)  
+Developed forecasting models and automated reporting systems using R and Shiny.
+
+---
+
+## Education
+
+- **M.Sc. Statistics** — Savitribai Phule Pune University  
+- **B.Sc. Statistics** — Fergusson College, Pune
+
+---
+
+## Open-Source Packages
+
+| Package | Purpose |
+|---------|---------|
+| [clinChat](https://cran.r-project.org/package=clinChat) | Clinical data chat interfaces |
+| [chatcache](https://cran.r-project.org/package=chatcache) | LLM response caching |
+| [trialfigs](https://cran.r-project.org/package=trialfigs) | Clinical trial graphics |
+| [clinRval](https://cran.r-project.org/package=clinRval) | R validation for trials |
+| [definecore](https://cran.r-project.org/package=definecore) | Define-XML generation |
+| [openstudyval](https://cran.r-project.org/package=openstudyval) | FDA study data validation |
+
+---
+
+## Publications
+
+### Books
+- **Mathematical Statistics** — FY BCS, Pune University (2020)
+- **Descriptive Statistics** — FY BCS, Pune University (2020)
+
+### Conference
+- **AI-Powered SDTM Integration for Real-Time Pharmacovigilance: Predicting Drug-Related SAEs**  
+  ISCR Conference, New Delhi (Feb 2026)
+
+---
+
+## Contact
+
+- **Email:** [skrchalwadicg@gmail.com](mailto:skrchalwadicg@gmail.com)
+- **GitHub:** [shekharchalwadigrepo-hub](https://github.com/shekharchalwadigrepo-hub)
+- **Location:** Bengaluru, India

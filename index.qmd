@@ -53,4 +53,4 @@ Some packages work well together:
 **Shekhar Eranna Chalwadi**
 
 - GitHub: [shekharchalwadigrepo-hub](https://github.com/shekharchalwadigrepo-hub)
-- CRAN: [packages by author](https://cran.r-project.org/web/checks/check_results_by_author.html)
+- Email: [skrchalwadicg@gmail.com](mailto:skrchalwadicg@gmail.com)

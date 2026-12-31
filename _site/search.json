@@ -144,14 +144,42 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
+    "text": "Technical Lead – Statistical Programming\nEphicacy Lifescience Analytics, Bengaluru\nDeveloper of open-source R packages for clinical research, regulatory submissions, and AI-assisted workflows. All packages are available on CRAN under the MIT License.\n\n\n\nTechnical Lead – Statistical Programming · Ephicacy Lifescience Analytics (Aug 2023 – Present)\nLead development of R Shiny applications for clinical safety and efficacy analysis, including automated testing, CI/CD workflows, and SAS-to-R training.\nAssistant Manager – Data Science · TCS (Jan 2022 – Aug 2023)\nBuilt predictive models and R Shiny applications for clinical trial fraud detection and reporting.\nConsultant – Statistical Modeling · Capgemini (Oct 2015 – Jan 2022)\nDeveloped forecasting models and automated reporting systems using R and Shiny.\n\n\n\n\n\nM.Sc. Statistics — Savitribai Phule Pune University\n\nB.Sc. Statistics — Fergusson College, Pune\n\n\n\n\n\n\n\n\nPackage\nPurpose\n\n\n\n\nclinChat\nClinical data chat interfaces\n\n\nchatcache\nLLM response caching\n\n\ntrialfigs\nClinical trial graphics\n\n\nclinRval\nR validation for trials\n\n\ndefinecore\nDefine-XML generation\n\n\nopenstudyval\nFDA study data validation\n\n\n\n\n\n\n\n\n\n\nMathematical Statistics — FY BCS, Pune University (2020)\nDescriptive Statistics — FY BCS, Pune University (2020)\n\n\n\n\n\nAI-Powered SDTM Integration for Real-Time Pharmacovigilance: Predicting Drug-Related SAEs\nISCR Conference, New Delhi (Feb 2026)\n\n\n\n\n\n\n\nEmail: skrchalwadicg@gmail.com\nGitHub: shekharchalwadigrepo-hub\nLocation: Bengaluru, India"
   },
   {
-    "objectID": "about.html#about",
-    "href": "about.html#about",
+    "objectID": "about.html#experience",
+    "href": "about.html#experience",
     "title": "About",
     "section": "",
-    "text": "Shekhar Eranna Chalwadi develops open-source R packages for clinical research, regulatory submissions, and modern AI-assisted data workflows.\nAll packages are available on CRAN under the MIT License.\n\n\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
+    "text": "Technical Lead – Statistical Programming · Ephicacy Lifescience Analytics (Aug 2023 – Present)\nLead development of R Shiny applications for clinical safety and efficacy analysis, including automated testing, CI/CD workflows, and SAS-to-R training.\nAssistant Manager – Data Science · TCS (Jan 2022 – Aug 2023)\nBuilt predictive models and R Shiny applications for clinical trial fraud detection and reporting.\nConsultant – Statistical Modeling · Capgemini (Oct 2015 – Jan 2022)\nDeveloped forecasting models and automated reporting systems using R and Shiny."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "",
+    "text": "M.Sc. Statistics — Savitribai Phule Pune University\n\nB.Sc. Statistics — Fergusson College, Pune"
+  },
+  {
+    "objectID": "about.html#open-source-packages",
+    "href": "about.html#open-source-packages",
+    "title": "About",
+    "section": "",
+    "text": "Package\nPurpose\n\n\n\n\nclinChat\nClinical data chat interfaces\n\n\nchatcache\nLLM response caching\n\n\ntrialfigs\nClinical trial graphics\n\n\nclinRval\nR validation for trials\n\n\ndefinecore\nDefine-XML generation\n\n\nopenstudyval\nFDA study data validation"
+  },
+  {
+    "objectID": "about.html#publications",
+    "href": "about.html#publications",
+    "title": "About",
+    "section": "",
+    "text": "Mathematical Statistics — FY BCS, Pune University (2020)\nDescriptive Statistics — FY BCS, Pune University (2020)\n\n\n\n\n\nAI-Powered SDTM Integration for Real-Time Pharmacovigilance: Predicting Drug-Related SAEs\nISCR Conference, New Delhi (Feb 2026)"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About",
+    "section": "",
+    "text": "Email: skrchalwadicg@gmail.com\nGitHub: shekharchalwadigrepo-hub\nLocation: Bengaluru, India"
   },
   {
     "objectID": "chatcache.html",
@@ -228,7 +256,7 @@
     "href": "index.html",
     "title": "Welcome",
     "section": "",
-    "text": "Open-source R packages for clinical research, regulatory submissions, and modern data workflows.\n\n\nThis website documents a collection of R packages developed for clinical trial work, regulatory submissions, and AI-assisted data analysis. All packages are published on CRAN and released under the MIT License.\n\n\n\n\n\n\nArea\nPackages\n\n\n\n\nAI & LLM\nclinChat, chatcache\n\n\nClinical Trials\ntrialfigs, clinRval\n\n\nRegulatory / FDA\ndefinecore, openstudyval\n\n\n\n\n\n\nInstall all packages at once:\ninstall.packages(c(\n  \"clinChat\",\n  \"chatcache\",\n  \"trialfigs\",\n  \"clinRval\",\n  \"definecore\",\n  \"openstudyval\"\n))\nOr install individually as needed.\n\n\n\nSome packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow.\n\n\n\n\n\nPackages — Detailed documentation for each package\nAbout — Contact and background\n\n\n\n\nShekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nCRAN: packages by author"
+    "text": "Open-source R packages for clinical research, regulatory submissions, and modern data workflows.\n\n\nThis website documents a collection of R packages developed for clinical trial work, regulatory submissions, and AI-assisted data analysis. All packages are published on CRAN and released under the MIT License.\n\n\n\n\n\n\nArea\nPackages\n\n\n\n\nAI & LLM\nclinChat, chatcache\n\n\nClinical Trials\ntrialfigs, clinRval\n\n\nRegulatory / FDA\ndefinecore, openstudyval\n\n\n\n\n\n\nInstall all packages at once:\ninstall.packages(c(\n  \"clinChat\",\n  \"chatcache\",\n  \"trialfigs\",\n  \"clinRval\",\n  \"definecore\",\n  \"openstudyval\"\n))\nOr install individually as needed.\n\n\n\nSome packages work well together:\n\nclinChat + chatcache — Use chatcache to cache LLM responses when building conversational interfaces with clinChat.\ndefinecore + openstudyval — Generate Define-XML with definecore, then validate the study package with openstudyval.\ntrialfigs + clinRval — Create submission-style figures and support validation evidence for the same clinical review workflow.\n\n\n\n\n\nPackages — Detailed documentation for each package\nAbout — Contact and background\n\n\n\n\nShekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
   },
   {
     "objectID": "index.html#about-this-site",
@@ -270,7 +298,7 @@
     "href": "index.html#author",
     "title": "Welcome",
     "section": "",
-    "text": "Shekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nCRAN: packages by author"
+    "text": "Shekhar Eranna Chalwadi\n\nGitHub: shekharchalwadigrepo-hub\nEmail: skrchalwadicg@gmail.com"
   },
   {
     "objectID": "packages.html",
